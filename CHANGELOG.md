@@ -13,6 +13,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+## [2.1.2] - 2026-12-30
+
+### Changed
+
+- The company Netresearch DTT GmbH is Lufox Digital GmbH now. The author, the licence and the links name the new company; the package name stays `netresearch/composer-agent-skill-plugin`.
+
 ## [2.1.1] - 2026-06-09
 
 ### Changed
@@ -188,7 +194,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Path Traversal Protection**: Uses `realpath()` to resolve canonical paths
 - **XML Escaping**: Properly escapes skill metadata in generated XML
 
-[Unreleased]: https://github.com/netresearch/composer-agent-skill-plugin/compare/v2.1.1...HEAD
+[Unreleased]: https://github.com/lufox-digital/composer-agent-skill-plugin/compare/v2.1.2...HEAD
+[2.1.2]: https://github.com/lufox-digital/composer-agent-skill-plugin/compare/v2.1.1...v2.1.2
 [2.1.1]: https://github.com/netresearch/composer-agent-skill-plugin/compare/v2.1.0...v2.1.1
 [2.1.0]: https://github.com/netresearch/composer-agent-skill-plugin/compare/v2.0.0...v2.1.0
 [2.0.0]: https://github.com/netresearch/composer-agent-skill-plugin/compare/v1.1.5...v2.0.0
